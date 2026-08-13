@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ManueloApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52679dc1a3bab78b50f657a54452f4869564bf51")]
 [assembly: System.Reflection.AssemblyProductAttribute("ManueloApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ManueloApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

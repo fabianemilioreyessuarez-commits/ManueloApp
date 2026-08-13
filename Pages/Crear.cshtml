@@ -1,41 +1,42 @@
 @page
 @model CrearModel
 @{
-    ViewData["Title"] = "Crear Contacto";
+    ViewData["Title"] = "Crear contacto";
 }
 
-<h1>crear contacto</h1>
+<h1>Crear contacto</h1>
 
-<form method="post">
-        <div>
-        <label asp-for="NuevoContacto.Nombre"></label>
-        <input asp-for="NuevoContacto.Nombre" />
+<form method="post" class="col-md-6">
+    <div class="mb-3">
+        <label asp-for="NuevoContacto.Nombre" class="form-label"></label>
+        <input asp-for="NuevoContacto.Nombre" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="NuevoContacto.Apellido"></label>
-        <input asp-for="NuevoContacto.Apellido" />
+    <div class="mb-3">
+        <label asp-for="NuevoContacto.Apellido" class="form-label"></label>
+        <input asp-for="NuevoContacto.Apellido" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="NuevoContacto.FechaNacimiento"></label>
-        <input asp-for="NuevoContacto.FechaNacimiento" />
+    <div class="mb-3">
+        <label asp-for="NuevoContacto.FechaNacimiento" class="form-label"></label>
+        <input asp-for="NuevoContacto.FechaNacimiento" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="NuevoContacto.ContactoId"></label>
-        <input asp-for="NuevoContacto.ContactoId" />
+    <div class="mb-3">
+        <label asp-for="NuevoContacto.ContactoId" class="form-label"></label>
+        <input asp-for="NuevoContacto.ContactoId" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="NuevoContacto.Telefono"></label>
-        <input asp-for="NuevoContacto.Telefono" />
+    <div class="mb-3">
+        <label asp-for="NuevoContacto.Telefono" class="form-label"></label>
+        <input asp-for="NuevoContacto.Telefono" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="NuevoContacto.Direccion"></label>
-        <input asp-for="NuevoContacto.Direccion" />
+    <div class="mb-3">
+        <label asp-for="NuevoContacto.Direccion" class="form-label"></label>
+        <input asp-for="NuevoContacto.Direccion" class="form-control" />
     </div>
 
-    <button type="submit">Guardar</button>
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
 </form>

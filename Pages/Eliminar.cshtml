@@ -6,16 +6,32 @@
 
 <h1>Eliminar contacto</h1>
 
-<p>¿Estás seguro de que quieres eliminar este contacto?</p>
+<div class="alert alert-danger">
+    ¿Estás seguro de que quieres eliminar este contacto?
+</div>
 
-<p>Nombre: @Model.ContactoAEliminar.Nombre</p>
-<p>Apellido: @Model.ContactoAEliminar.Apellido</p>
-<p>Fecha de nacimiento: @Model.ContactoAEliminar.FechaNacimiento.ToShortDateString()</p>
-<p>Cédula: @Model.ContactoAEliminar.ContactoId</p>
-<p>Teléfono: @Model.ContactoAEliminar.Telefono</p>
-<p>Dirección: @Model.ContactoAEliminar.Direccion</p>
+<dl class="row col-md-6">
+    <dt class="col-sm-4">Nombre</dt>
+    <dd class="col-sm-8">@Model.ContactoAEliminar.Nombre</dd>
+
+    <dt class="col-sm-4">Apellido</dt>
+    <dd class="col-sm-8">@Model.ContactoAEliminar.Apellido</dd>
+
+    <dt class="col-sm-4">Fecha de nacimiento</dt>
+    <dd class="col-sm-8">@Model.ContactoAEliminar.FechaNacimiento.ToShortDateString()</dd>
+
+    <dt class="col-sm-4">Cédula</dt>
+    <dd class="col-sm-8">@Model.ContactoAEliminar.ContactoId</dd>
+
+    <dt class="col-sm-4">Teléfono</dt>
+    <dd class="col-sm-8">@Model.ContactoAEliminar.Telefono</dd>
+
+    <dt class="col-sm-4">Dirección</dt>
+    <dd class="col-sm-8">@Model.ContactoAEliminar.Direccion</dd>
+</dl>
 
 <form method="post">
     <input type="hidden" asp-for="ContactoAEliminar.ContactoId" />
-    <button type="submit">Eliminar</button>
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
 </form>

@@ -2,9 +2,11 @@ using ManueloApp.Data;
 using ManueloApp.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.AspNetCore.Authorization;
 
 namespace ManueloApp.Pages;
 
+[Authorize]
 public class IndexModel : PageModel
 {
 

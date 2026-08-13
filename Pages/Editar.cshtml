@@ -1,41 +1,42 @@
 @page "{id}"
 @model EditarModel
 @{
-    ViewData["Title"] = "Crear Contacto";
+    ViewData["Title"] = "Editar contacto";
 }
 
-<h1>crear contacto</h1>
+<h1>Editar contacto</h1>
 
-<form method="post">
-    <div>
-        <label asp-for="EditarContacto.Nombre"></label>
-        <input asp-for="EditarContacto.Nombre" />
+<form method="post" class="col-md-6">
+    <div class="mb-3">
+        <label asp-for="EditarContacto.Nombre" class="form-label"></label>
+        <input asp-for="EditarContacto.Nombre" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="EditarContacto.Apellido"></label>
-        <input asp-for="EditarContacto.Apellido" />
+    <div class="mb-3">
+        <label asp-for="EditarContacto.Apellido" class="form-label"></label>
+        <input asp-for="EditarContacto.Apellido" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="EditarContacto.FechaNacimiento"></label>
-        <input asp-for="EditarContacto.FechaNacimiento" />
+    <div class="mb-3">
+        <label asp-for="EditarContacto.FechaNacimiento" class="form-label"></label>
+        <input asp-for="EditarContacto.FechaNacimiento" class="form-control" />
     </div>
 
-    <div>
+    <div class="mb-3">
         <input type="hidden" asp-for="EditarContacto.ContactoId" />
-        <p>Cédula: @Model.EditarContacto.ContactoId</p>
+        <p><strong>Cédula:</strong> @Model.EditarContacto.ContactoId</p>
     </div>
 
-    <div>
-        <label asp-for="EditarContacto.Telefono"></label>
-        <input asp-for="EditarContacto.Telefono" />
+    <div class="mb-3">
+        <label asp-for="EditarContacto.Telefono" class="form-label"></label>
+        <input asp-for="EditarContacto.Telefono" class="form-control" />
     </div>
 
-    <div>
-        <label asp-for="EditarContacto.Direccion"></label>
-        <input asp-for="EditarContacto.Direccion" />
+    <div class="mb-3">
+        <label asp-for="EditarContacto.Direccion" class="form-label"></label>
+        <input asp-for="EditarContacto.Direccion" class="form-control" />
     </div>
 
-    <button type="submit">Guardar cambios</button>
+    <button type="submit" class="btn btn-primary">Guardar cambios</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
 </form>
