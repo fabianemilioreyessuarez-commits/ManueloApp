@@ -1,0 +1,41 @@
+@page
+@model CrearModel
+@{
+    ViewData["Title"] = "Crear Contacto";
+}
+
+<h1>crear contacto</h1>
+
+<form method="post">
+        <div>
+        <label asp-for="NuevoContacto.Nombre"></label>
+        <input asp-for="NuevoContacto.Nombre" />
+    </div>
+
+    <div>
+        <label asp-for="NuevoContacto.Apellido"></label>
+        <input asp-for="NuevoContacto.Apellido" />
+    </div>
+
+    <div>
+        <label asp-for="NuevoContacto.FechaNacimiento"></label>
+        <input asp-for="NuevoContacto.FechaNacimiento" />
+    </div>
+
+    <div>
+        <label asp-for="NuevoContacto.ContactoId"></label>
+        <input asp-for="NuevoContacto.ContactoId" />
+    </div>
+
+    <div>
+        <label asp-for="NuevoContacto.Telefono"></label>
+        <input asp-for="NuevoContacto.Telefono" />
+    </div>
+
+    <div>
+        <label asp-for="NuevoContacto.Direccion"></label>
+        <input asp-for="NuevoContacto.Direccion" />
+    </div>
+
+    <button type="submit">Guardar</button>
+</form>

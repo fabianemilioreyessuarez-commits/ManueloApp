@@ -1,0 +1,41 @@
+@page "{id}"
+@model EditarModel
+@{
+    ViewData["Title"] = "Crear Contacto";
+}
+
+<h1>crear contacto</h1>
+
+<form method="post">
+    <div>
+        <label asp-for="EditarContacto.Nombre"></label>
+        <input asp-for="EditarContacto.Nombre" />
+    </div>
+
+    <div>
+        <label asp-for="EditarContacto.Apellido"></label>
+        <input asp-for="EditarContacto.Apellido" />
+    </div>
+
+    <div>
+        <label asp-for="EditarContacto.FechaNacimiento"></label>
+        <input asp-for="EditarContacto.FechaNacimiento" />
+    </div>
+
+    <div>
+        <input type="hidden" asp-for="EditarContacto.ContactoId" />
+        <p>Cédula: @Model.EditarContacto.ContactoId</p>
+    </div>
+
+    <div>
+        <label asp-for="EditarContacto.Telefono"></label>
+        <input asp-for="EditarContacto.Telefono" />
+    </div>
+
+    <div>
+        <label asp-for="EditarContacto.Direccion"></label>
+        <input asp-for="EditarContacto.Direccion" />
+    </div>
+
+    <button type="submit">Guardar cambios</button>
+</form>
